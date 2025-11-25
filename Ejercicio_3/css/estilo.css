@@ -1,0 +1,30 @@
+body{
+    background-color: lemonchiffon;
+}
+h1,h2,h3{
+
+    text-align: center;
+}
+.imagen90{
+    width: 90%;
+}
+p{
+ text-align: justify;
+font-size: 15pt;
+color: gray;
+
+}
+.imagen10{
+    width: 40%;
+}
+.center{
+    text-align: center;
+}
+.ver{
+    text-align: justify;
+    font-size: 18pt;
+}
+a{
+    display: block;
+    color: orange;
+}
